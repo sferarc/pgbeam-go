@@ -1,5 +1,11 @@
 # @pgbeam/go-sdk
 
+## 0.8.5
+
+### Patch Changes
+
+- 2315cdf: chore(deps): update dependencies to their latest versions
+
 ## 0.8.4
 
 ### Patch Changes
