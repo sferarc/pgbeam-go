@@ -1,5 +1,12 @@
 # @pgbeam/go-sdk
 
+## 0.8.6
+
+### Patch Changes
+
+- 40578ea: The connected apps page names the project and policy a database MCP consent reaches, through a new internal `GET /v1/agent-grants`.
+- bc322f0: Revoke a database MCP grant credential in the same action that deletes its consent, instead of at the next sweep.
+
 ## 0.8.5
 
 ### Patch Changes
